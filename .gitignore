@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights, training artifacts and datasets
+*.keras
+*.h5
+*.npy
+data/
+cifar-10-batches-py/
+
+# OS
+.DS_Store
+Thumbs.db
